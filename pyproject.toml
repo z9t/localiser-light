@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "localiser-light"
+version = "0.1.0"
+description = "Dependency-free AU/US/UK/CA English localiser lite CLI and agent skill installer."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Regionaliser"}]
+keywords = ["localisation", "regional-english", "agents", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/z9t/localiser-light"
+Source = "https://github.com/z9t/localiser-light"
+
+[project.scripts]
+localiser-light = "localiser_light.cli:main"
+localizer-light = "localiser_light.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+localiser_light = ["SKILL.md"]
